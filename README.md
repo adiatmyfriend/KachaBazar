@@ -42,4 +42,4 @@ Sign-in is simulated: no account is created and no credentials are stored or sen
 - Google Fonts (DM Sans, Manrope): fonts.
 
 ## License
-MIT. See the `LICENSE` file.
+MIT. See the [LICENSE](LICENSE) file.
